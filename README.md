@@ -370,26 +370,9 @@ The preprocessing pipeline includes:
 
 ---
 
-# Screenshots
 
-```
-screenshots/
-│
-├── Home.png
-├── Login.png
-├── Patient Dashboard.png
-├── Doctor Dashboard.png
-├── Admin Dashboard.png
-├── Disease Prediction.png
-├── Appointment Booking.png
-└── Prescription.png
-```
 
-Example:
 
-<p align="center">
-<img src="screenshots/Home.png" width="900">
-</p>
 
 ---
 
@@ -435,13 +418,7 @@ The authors express sincere gratitude to the Department of Computer Science and 
 
 ---
 
-# License
 
-This project is released under the **MIT License**.
-
-See the `LICENSE` file for more information.
-
----
 
 ## Contact
 
@@ -449,14 +426,10 @@ See the `LICENSE` file for more information.
 
 Email: kotariswamy1@gmail.com
 
-GitHub: https://github.com/your-username
+GitHub: https:///github.com/Swamy85/SmartCare/
 
-LinkedIn: https://linkedin.com/in/your-profile
+LinkedIn: https://www.linkedin.com/in/kotariswamy85/
 
 ---
 
-<div align="center">
 
-If you found this project useful, consider giving it a ⭐ on GitHub.
-
-</div>
