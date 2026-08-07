@@ -426,9 +426,6 @@ The authors express sincere gratitude to the Department of Computer Science and 
 
 Email: kotariswamy1@gmail.com
 
-GitHub: https:///github.com/Swamy85/SmartCare/
-
-LinkedIn: https://www.linkedin.com/in/kotariswamy85/
 
 ---
 
